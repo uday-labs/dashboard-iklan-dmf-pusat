@@ -1,0 +1,9 @@
+streamlit>=1.50,<2
+pandas>=2.3,<3
+gspread>=6.1,<7
+google-auth>=2.35,<3
+Pillow>=10,<13
+XlsxWriter
+python-pptx
+matplotlib
+reportlab
